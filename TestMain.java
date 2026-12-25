@@ -45,10 +45,13 @@ class TestMain{
 //        System.out.print("Enter a WeekDayNumber:");
 //        int n= sc.nextInt();
 //        WeekName wn=new WeekName(n);
-        System.out.print("Enter a MonthNumber:");
+//        System.out.print("Enter a MonthNumber:");
+//        int n= sc.nextInt();
+//        MonthName wn=new MonthName(n);
+        System.out.print("Enter a Number:");
         int n= sc.nextInt();
-        MonthName wn=new MonthName(n);
-
+        PrimeOrNot pn =new PrimeOrNot();
+        pn.primeOrNot(n);
 
 
 
