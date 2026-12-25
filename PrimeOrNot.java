@@ -8,18 +8,25 @@ class PrimeOrNot{
     {
         this.n=n;
     }
-    public void primeOrNot(int n)
+    public boolean primeOrNot(int n)
     {
         if(n>0)
         {
-            if(n%1==0&&n%n==0&&n%2==0||n%3==0)
+            boolean prime =n>1;
+            for(int i=2;i<=n/1;i++)
             {
-                System.out.println("Its is not a prime Number !!!");
+                if(n%i==0)
+                {
+                    prime=false;
+                    break;
+                }
             }
+            if(prime)
+                System.out.println("It is a PrimeNumber!!!");
             else
-                System.out.println("Prime NUmber!!");
+                System.out.println("It is Not a PrimeNumber!!!");
         }
-        else
-            System.out.println("Enter a Postive Integer");
+        return false;
+
     }
 }
