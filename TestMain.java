@@ -48,12 +48,54 @@ class TestMain{
 //        System.out.print("Enter a MonthNumber:");
 //        int n= sc.nextInt();
 //        MonthName wn=new MonthName(n);
-        System.out.print("Enter a Number:");
-        int n= sc.nextInt();
-        PrimeOrNot pn =new PrimeOrNot();
-        pn.primeOrNot(n);
-
-
-
+//        System.out.print("Enter a Number:");
+//        int n= sc.nextInt();
+//        PrimeOrNot pn =new PrimeOrNot();
+//        pn.primeOrNot(n);
+//        System.out.print("Enter a Number:");
+//        int n= sc.nextInt();
+//        DistinctValues dv =new DistinctValues();
+   //     dv.isDistinctDigits(n);
+//        System.out.print("Enter a Number:");
+//        int n= sc.nextInt();
+//        LargestOrSamllestOrNeitherMiddleElement obj = new LargestOrSamllestOrNeitherMiddleElement();
+//        obj.largestOrSamllestOrNeitherMiddleElement(n);
+//                System.out.print("Enter a Number:");
+//                  int n= sc.nextInt();
+//        Check1stAndLastAreEqual ch=new Check1stAndLastAreEqual();
+//        ch.check1stAndLastAreEqual(n);
+//        System.out.print("Enter a Number:");
+//        int n= sc.nextInt();
+//        CheckIsItASingleOrDoubleOrMultipleDigit.checkIsItASingleOrDoubleOrMultipleDigit(n);
+//        System.out.print("Enter a Number:");
+//        int n= sc.nextInt();
+//     CheckNumberisMulipleOf7OrEndsWith7.checkNumberisMulipleOf7OrEndsWith7(n);
+//        System.out.print("Enter the value for 'X':");
+//        int x= sc.nextInt();
+//        System.out.println();
+//        System.out.print("Enter the value for 'Y':");
+//        int y= sc.nextInt();
+//        System.out.println();
+//        PointsOnCoordanatesLies.pointsOnCoordanatesLies(x,y);
+//        System.out.print("Enter the Amout:");
+//        int x= sc.nextInt();
+//        System.out.println();
+//        Currency.currency(x);
+//        System.out.print("Enter a Number:");
+//        int x= sc.nextInt();
+//        System.out.println();
+//        CheckNumberLiebetween100To999 c= new CheckNumberLiebetween100To999(x);
+        System.out.println("Enter any two values and Another one AS '0' !!");
+        System.out.print("Enter the first Angle in Triangle:");
+        int x= sc.nextInt();
+        System.out.println();
+        System.out.print("Enter The Second Angle in Triangle:");
+        int y= sc.nextInt();
+        System.out.println();
+        System.out.print("Enter The Third Angle in Triangle:");
+        int z= sc.nextInt();
+        System.out.println();
+        Finding3rdAngleFromTakingRemaining2AnglesInTriangle Fd=
+                new Finding3rdAngleFromTakingRemaining2AnglesInTriangle(x,y,z);
     }
 }
